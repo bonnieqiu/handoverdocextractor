@@ -13,6 +13,12 @@ When you’re on **WhatsApp Web**, this extension lets you enter a list of patie
 - **Formats the handover** into a clean, multi-line block with bolded name and labels.
 - Lets you **copy to clipboard with rich formatting** (`text/html`), so bold is preserved when pasting into Google Docs.
 
+## Tech stack
+
+- **Chrome Extension (Manifest V3)**
+- **JavaScript** for DOM parsing and message scanning (`contentScript.js`, `popup.js`)
+- **HTML/CSS** for the popup UI
+
 ## Install / Load (Developer Mode)
 
 1. Open Chrome and go to `chrome://extensions`
