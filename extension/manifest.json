@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Handover Extractor for WhatsApp",
+  "version": "0.1.0",
+  "description": "Scan WhatsApp Web chat for patient blurbs and output a sorted handover document.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Handover Extractor",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["https://web.whatsapp.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://web.whatsapp.com/*"],
+      "js": ["contentScript.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
