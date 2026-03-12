@@ -47,7 +47,7 @@ When you’re on **WhatsApp Web**, this extension lets you enter a list of patie
 For each patient, the output is shaped like:
 
 ```text
-**7123-01 Cheng, Alan (Yanbo)**
+**7123-01 Cheng, Alan (Dr. Smith)**
 25M admitted for kidney stone, had surgery done on march, 8. uncomplicated, here for post-operative recovery
 **PMHx:** ADHD, OCD, obesity
 **Diet:** regular
